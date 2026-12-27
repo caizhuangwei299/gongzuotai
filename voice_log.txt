@@ -1,0 +1,80 @@
+00:46:02 LEVEL rms=0.0076 peak=0.0222 noise=0.0023 thr=0.0042 speech=1
+00:46:03 SEGMENT dur=2.14s rms=0.0038
+00:46:03 RESULT '打开新管家'
+00:46:04 LEVEL rms=0.0023 peak=0.0068 noise=0.0023 thr=0.0042 speech=0
+00:46:06 LEVEL rms=0.0027 peak=0.0080 noise=0.0023 thr=0.0042 speech=0
+00:46:08 LEVEL rms=0.0025 peak=0.0071 noise=0.0022 thr=0.0042 speech=0
+00:46:10 SPEECH_START rms=0.0051 thr=0.0042
+00:46:10 LEVEL rms=0.0035 peak=0.0098 noise=0.0022 thr=0.0042 speech=1
+00:46:11 SEGMENT dur=1.76s rms=0.0033
+00:46:11 RESULT '打开酷狗'
+00:46:12 LEVEL rms=0.0024 peak=0.0076 noise=0.0023 thr=0.0042 speech=0
+00:46:13 SPEECH_START rms=0.0062 thr=0.0042
+00:46:14 LEVEL rms=0.0066 peak=0.0186 noise=0.0024 thr=0.0042 speech=1
+00:46:15 SEGMENT dur=1.63s rms=0.0036
+00:46:15 RESULT '打开酷狗'
+00:46:16 LEVEL rms=0.0021 peak=0.0054 noise=0.0023 thr=0.0042 speech=0
+00:46:18 LEVEL rms=0.0023 peak=0.0081 noise=0.0022 thr=0.0042 speech=0
+00:46:20 LEVEL rms=0.0028 peak=0.0078 noise=0.0024 thr=0.0042 speech=0
+00:46:20 SPEECH_START rms=0.0062 thr=0.0042
+00:46:20 SEGMENT dur=1.06s rms=0.0031
+00:46:21 RESULT '嗯关闭'
+00:46:22 LEVEL rms=0.0021 peak=0.0063 noise=0.0023 thr=0.0042 speech=0
+00:46:24 LEVEL rms=0.0020 peak=0.0061 noise=0.0022 thr=0.0042 speech=0
+00:46:26 LEVEL rms=0.0022 peak=0.0064 noise=0.0025 thr=0.0042 speech=0
+00:46:28 LEVEL rms=0.0020 peak=0.0052 noise=0.0023 thr=0.0042 speech=0
+00:46:30 LEVEL rms=0.0023 peak=0.0070 noise=0.0023 thr=0.0042 speech=0
+00:46:32 LEVEL rms=0.0024 peak=0.0067 noise=0.0022 thr=0.0042 speech=0
+00:46:34 LEVEL rms=0.0021 peak=0.0050 noise=0.0022 thr=0.0042 speech=0
+00:46:36 LEVEL rms=0.0025 peak=0.0064 noise=0.0022 thr=0.0042 speech=0
+00:46:38 LEVEL rms=0.0023 peak=0.0056 noise=0.0025 thr=0.0042 speech=0
+00:46:38 SPEECH_START rms=0.0048 thr=0.0042
+00:46:39 SEGMENT dur=1.18s rms=0.0030
+00:46:40 CLOUD_EMPTY_TRY_LOCAL failed=False
+00:46:40 RESULT 'no gallery'
+00:46:40 LEVEL rms=0.0024 peak=0.0067 noise=0.0023 thr=0.0042 speech=0
+00:46:42 LEVEL rms=0.0019 peak=0.0056 noise=0.0022 thr=0.0042 speech=0
+00:46:44 LEVEL rms=0.0021 peak=0.0069 noise=0.0022 thr=0.0042 speech=0
+00:46:46 LEVEL rms=0.0021 peak=0.0064 noise=0.0025 thr=0.0042 speech=0
+00:46:48 LEVEL rms=0.0018 peak=0.0048 noise=0.0024 thr=0.0042 speech=0
+00:46:50 LEVEL rms=0.0021 peak=0.0050 noise=0.0023 thr=0.0042 speech=0
+00:46:52 LEVEL rms=0.0025 peak=0.0059 noise=0.0023 thr=0.0042 speech=0
+00:46:54 LEVEL rms=0.0023 peak=0.0055 noise=0.0022 thr=0.0042 speech=0
+00:46:55 SPEECH_START rms=0.0046 thr=0.0042
+00:46:56 SEGMENT dur=1.18s rms=0.0030
+00:46:56 RESULT '打开了'
+00:46:56 LEVEL rms=0.0025 peak=0.0066 noise=0.0023 thr=0.0042 speech=0
+00:46:58 LEVEL rms=0.0043 peak=0.0121 noise=0.0023 thr=0.0042 speech=0
+00:46:58 SPEECH_START rms=0.0043 thr=0.0042
+00:46:59 SEGMENT dur=1.02s rms=0.0028
+00:46:59 CLOUD_EMPTY_TRY_LOCAL failed=False
+00:46:59 RESULT '下一个'
+00:47:00 LEVEL rms=0.0023 peak=0.0085 noise=0.0023 thr=0.0042 speech=0
+00:47:02 LEVEL rms=0.0018 peak=0.0048 noise=0.0025 thr=0.0042 speech=0
+00:47:04 SPEECH_START rms=0.0045 thr=0.0042
+00:47:04 LEVEL rms=0.0047 peak=0.0140 noise=0.0025 thr=0.0042 speech=1
+00:47:05 SEGMENT dur=1.15s rms=0.0033
+00:47:05 RESULT '打开千问'
+00:47:06 LEVEL rms=0.0023 peak=0.0062 noise=0.0023 thr=0.0042 speech=0
+00:47:08 LEVEL rms=0.0023 peak=0.0066 noise=0.0024 thr=0.0042 speech=0
+00:47:09 SPEECH_START rms=0.0043 thr=0.0042
+00:47:10 LEVEL rms=0.0074 peak=0.0146 noise=0.0027 thr=0.0042 speech=1
+00:47:12 LEVEL rms=0.0046 peak=0.0146 noise=0.0027 thr=0.0042 speech=1
+00:47:14 LEVEL rms=0.0024 peak=0.0069 noise=0.0027 thr=0.0042 speech=1
+00:47:14 SEGMENT dur=6.08s rms=0.0046
+00:47:15 RESULT '关闭打开酷狗'
+00:47:15 SPEECH_START rms=0.0069 thr=0.0052
+00:47:16 SEGMENT dur=1.02s rms=0.0038
+00:47:16 CLOUD_EMPTY_TRY_LOCAL failed=False
+00:47:16 RESULT ''
+00:47:16 LEVEL rms=0.0033 peak=0.0096 noise=0.0036 thr=0.0052 speech=0
+00:47:18 LEVEL rms=0.0026 peak=0.0094 noise=0.0032 thr=0.0047 speech=0
+00:47:20 LEVEL rms=0.0033 peak=0.0095 noise=0.0028 thr=0.0042 speech=0
+00:47:22 SPEECH_START rms=0.0066 thr=0.0049
+00:47:22 LEVEL rms=0.0049 peak=0.0137 noise=0.0034 thr=0.0049 speech=1
+00:47:23 SEGMENT dur=1.54s rms=0.0040
+00:47:23 RESULT '呃关闭'
+00:47:24 LEVEL rms=0.0025 peak=0.0065 noise=0.0026 thr=0.0042 speech=0
+00:47:26 LEVEL rms=0.0029 peak=0.0096 noise=0.0023 thr=0.0042 speech=0
+00:47:27 SPEECH_START rms=0.0062 thr=0.0042
+00:47:28 STOP

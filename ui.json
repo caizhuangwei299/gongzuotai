@@ -1,0 +1,22 @@
+{
+  "bg": "preset:default",
+  "custom": "bg_custom.jpg",
+  "accent": "system",
+  "follow_win_theme": true,
+  "transparency": 15,
+  "card_trans": 52,
+  "blur": 50,
+  "scene": "all",
+  "smart_sort": true,
+  "dock": {
+    "size": 44,
+    "magnify": 1.59,
+    "anim": "pop",
+    "tint": "light",
+    "color": "#2BB8A8",
+    "opacity": 0,
+    "blur": 51,
+    "reflection": 21,
+    "round": 15
+  }
+}

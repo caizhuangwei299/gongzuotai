@@ -1,0 +1,866 @@
+{
+  "categories": [
+    {
+      "id": "work",
+      "name": "工作业务",
+      "emoji": "💼",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "game",
+      "name": "游戏",
+      "emoji": "🎮",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "video",
+      "name": "看剧娱乐",
+      "emoji": "🎬",
+      "color": "#ec4899"
+    },
+    {
+      "id": "tools",
+      "name": "工具软件",
+      "emoji": "🛠️",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "folders",
+      "name": "文件夹资料",
+      "emoji": "📁",
+      "color": "#10b981"
+    },
+    {
+      "id": "docs",
+      "name": "文档资料",
+      "emoji": "📄",
+      "color": "#00c7be"
+    }
+  ],
+  "items": [
+    {
+      "id": "work-1",
+      "cat": "work",
+      "name": "闲管家 · 闲鱼工作台",
+      "emoji": "🐟",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\闲管家-闲鱼工作台.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-2",
+      "cat": "work",
+      "name": "闲管家 · 客服聊天",
+      "emoji": "💬",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\闲管家-闲鱼客服聊天.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-3",
+      "cat": "work",
+      "name": "易店助手",
+      "emoji": "🛒",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\易店助手.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-4",
+      "cat": "work",
+      "name": "千牛工作台",
+      "emoji": "🐮",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\千牛工作台\\千牛工作台.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-5",
+      "cat": "work",
+      "name": "鱼店长 Pro",
+      "emoji": "🐠",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\鱼店长Pro.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-6",
+      "cat": "work",
+      "name": "淘气兔",
+      "emoji": "🐰",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\淘气兔.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-8",
+      "cat": "work",
+      "name": "美图秀秀",
+      "emoji": "✨",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\美图\\美图秀秀.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-10",
+      "cat": "work",
+      "name": "比特浏览器",
+      "emoji": "🧭",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\比特浏览器.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-11",
+      "cat": "work",
+      "name": "疾驰短信",
+      "emoji": "📩",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\疾驰短信\\疾驰短信.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-12",
+      "cat": "work",
+      "name": "dailiantong",
+      "emoji": "🔌",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\dailiantong\\dailiantong.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "work-13",
+      "cat": "work",
+      "name": "爱思助手",
+      "emoji": "📱",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\爱思助手\\爱思助手.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-1",
+      "cat": "game",
+      "name": "Steam",
+      "emoji": "🎮",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Steam\\Steam.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-2",
+      "cat": "game",
+      "name": "WeGame",
+      "emoji": "🐧",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\腾讯游戏\\WeGame\\WeGame.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-3",
+      "cat": "game",
+      "name": "Arena Breakout Infinite",
+      "emoji": "🔫",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Arena Breakout Infinite\\Arena Breakout Infinite.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-4",
+      "cat": "game",
+      "name": "Riot Client",
+      "emoji": "⚔️",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Riot Games\\Riot Client.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-5",
+      "cat": "game",
+      "name": "英雄联盟（Riot）",
+      "emoji": "🛡️",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Riot Games\\英雄聯盟.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-6",
+      "cat": "game",
+      "name": "英雄联盟 WeGame 版",
+      "emoji": "⚔️",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\腾讯游戏\\英雄联盟\\英雄联盟WeGame版.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-9",
+      "cat": "game",
+      "name": "雷电模拟器 14",
+      "emoji": "📱",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\雷电模拟器14\\雷电模拟器14.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-10",
+      "cat": "game",
+      "name": "雷电多开器",
+      "emoji": "🎛️",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\雷电多开器\\雷电多开器.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-11",
+      "cat": "game",
+      "name": "KOOK 语音",
+      "emoji": "🎧",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\KOOK\\KOOK.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-12",
+      "cat": "game",
+      "name": "雷神加速器",
+      "emoji": "⚡",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\雷神加速器.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-13",
+      "cat": "game",
+      "name": "小黑盒加速器",
+      "emoji": "🖤",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Qingfeng\\HeyboxAccelerator\\小黑盒加速器.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-14",
+      "cat": "game",
+      "name": "迅游加速器",
+      "emoji": "🚀",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\迅游\\迅游加速器.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-15",
+      "cat": "game",
+      "name": "迅游 · 网络修复",
+      "emoji": "🔧",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\迅游\\网络修复工具.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-16",
+      "cat": "game",
+      "name": "顺网云电脑",
+      "emoji": "☁️",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\顺网云电脑.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "game-17",
+      "cat": "game",
+      "name": "游戏加加",
+      "emoji": "📊",
+      "path": "C:\\Users\\Administrator\\Desktop\\游戏加加.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "video-1",
+      "cat": "video",
+      "name": "哔哩哔哩",
+      "emoji": "📺",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\哔哩哔哩.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "video-2",
+      "cat": "video",
+      "name": "抖音",
+      "emoji": "🎵",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\抖音.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "video-3",
+      "cat": "video",
+      "name": "PikPak 网盘",
+      "emoji": "🎞️",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\PikPak.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "video-4",
+      "cat": "video",
+      "name": "百度网盘",
+      "emoji": "📥",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\百度网盘\\百度网盘.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "video-5",
+      "cat": "video",
+      "name": "夸克",
+      "emoji": "🍿",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\夸克.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "video-6",
+      "cat": "video",
+      "name": "迅雷",
+      "emoji": "⚡",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\迅雷软件\\迅雷\\迅雷.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "video-7",
+      "cat": "video",
+      "name": "酷狗音乐",
+      "emoji": "🎧",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\酷狗音乐.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "video-8",
+      "cat": "video",
+      "name": "剪映专业版",
+      "emoji": "✂️",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\剪映专业版\\剪映专业版.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-1",
+      "cat": "tools",
+      "name": "Google Chrome",
+      "emoji": "🌐",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Google Chrome.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-2",
+      "cat": "tools",
+      "name": "Firefox",
+      "emoji": "🦊",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Firefox.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-3",
+      "cat": "tools",
+      "name": "Microsoft Edge",
+      "emoji": "🌊",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Microsoft Edge.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-4",
+      "cat": "tools",
+      "name": "Visual Studio Code",
+      "emoji": "💻",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Visual Studio Code\\Visual Studio Code.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-5",
+      "cat": "tools",
+      "name": "Node.js",
+      "emoji": "🟢",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Node.js\\Node.js.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-6",
+      "cat": "tools",
+      "name": "Xshell 8",
+      "emoji": "🖥️",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Xshell 8\\Xshell.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-7",
+      "cat": "tools",
+      "name": "Xftp 8",
+      "emoji": "📤",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Xftp 8\\Xftp.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-8",
+      "cat": "tools",
+      "name": "Xagent",
+      "emoji": "🛰️",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Xshell 8\\Xagent.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-9",
+      "cat": "tools",
+      "name": "Clash Verge",
+      "emoji": "🐱",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Clash Verge.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-10",
+      "cat": "tools",
+      "name": "火绒安全软件",
+      "emoji": "🛡️",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\火绒安全实验室\\Sysdiag\\火绒安全软件.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-11",
+      "cat": "tools",
+      "name": "UU 远程",
+      "emoji": "🖱️",
+      "path": "C:\\Users\\Administrator\\Desktop\\UU远程.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-12",
+      "cat": "tools",
+      "name": "WorkBuddy",
+      "emoji": "🤖",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\WorkBuddy.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-13",
+      "cat": "tools",
+      "name": "DeepSeek Harness",
+      "emoji": "🧠",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\DeepSeek Harness.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-14",
+      "cat": "tools",
+      "name": "豆包",
+      "emoji": "🫘",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\豆包.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-15",
+      "cat": "tools",
+      "name": "夸克 Kbot",
+      "emoji": "🛎️",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\夸克应用\\夸克Kbot.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-16",
+      "cat": "tools",
+      "name": "WPS Office",
+      "emoji": "📄",
+      "path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\WPS Office.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-17",
+      "cat": "tools",
+      "name": "微信",
+      "emoji": "💬",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\微信\\微信.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-18",
+      "cat": "tools",
+      "name": "QQ",
+      "emoji": "🐧",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\腾讯软件\\QQ\\QQ.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-19",
+      "cat": "tools",
+      "name": "Lume",
+      "emoji": "🌙",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Lume\\Lume.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-20",
+      "cat": "tools",
+      "name": "VGN VHUB",
+      "emoji": "⌨️",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\VGN VHUB.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-21",
+      "cat": "tools",
+      "name": "MaxsunSync2",
+      "emoji": "💡",
+      "path": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\MAXSUN\\MaxsunSync2.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "tools-22",
+      "cat": "tools",
+      "name": "复制工具",
+      "emoji": "📋",
+      "path": "C:\\Users\\Administrator\\Desktop\\复制工具.exe",
+      "kind": "app"
+    },
+    {
+      "id": "tools-23",
+      "cat": "tools",
+      "name": "Wallpaper Engine",
+      "emoji": "🖼️",
+      "path": "C:\\Users\\Administrator\\Desktop\\Wallpaper Engine：壁纸引擎.url",
+      "kind": "url"
+    },
+    {
+      "id": "folders-1",
+      "cat": "folders",
+      "name": "GM",
+      "emoji": "🛠️",
+      "path": "C:\\Users\\Administrator\\Desktop\\GM",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-2",
+      "cat": "folders",
+      "name": "GMTool",
+      "emoji": "🧰",
+      "path": "C:\\Users\\Administrator\\Desktop\\GMTool",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-3",
+      "cat": "folders",
+      "name": "Nugget",
+      "emoji": "🥚",
+      "path": "C:\\Users\\Administrator\\Desktop\\Nugget",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-4",
+      "cat": "folders",
+      "name": "sms-order-worker",
+      "emoji": "📨",
+      "path": "C:\\Users\\Administrator\\Desktop\\sms-order-worker",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-5",
+      "cat": "folders",
+      "name": "ysjiaodian",
+      "emoji": "📌",
+      "path": "C:\\Users\\Administrator\\Desktop\\ysjiaodian",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-6",
+      "cat": "folders",
+      "name": "站点主控",
+      "emoji": "🖥️",
+      "path": "C:\\Users\\Administrator\\Desktop\\站点主控",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-7",
+      "cat": "folders",
+      "name": "脚本 出售",
+      "emoji": "📜",
+      "path": "C:\\Users\\Administrator\\Desktop\\脚本 出售",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-8",
+      "cat": "folders",
+      "name": "脚本 迅游自用",
+      "emoji": "📜",
+      "path": "C:\\Users\\Administrator\\Desktop\\脚本 迅游自用",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-9",
+      "cat": "folders",
+      "name": "商品封面",
+      "emoji": "🖼️",
+      "path": "C:\\Users\\Administrator\\Desktop\\商品封面",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-10",
+      "cat": "folders",
+      "name": "港卡",
+      "emoji": "💳",
+      "path": "C:\\Users\\Administrator\\Desktop\\港卡",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-11",
+      "cat": "folders",
+      "name": "港卡最新",
+      "emoji": "💳",
+      "path": "C:\\Users\\Administrator\\Desktop\\港卡最新",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-12",
+      "cat": "folders",
+      "name": "闲管家最新",
+      "emoji": "🐟",
+      "path": "C:\\Users\\Administrator\\Desktop\\闲管家最新",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-13",
+      "cat": "folders",
+      "name": "豪猪接码",
+      "emoji": "🐗",
+      "path": "C:\\Users\\Administrator\\Desktop\\豪猪接码",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-14",
+      "cat": "folders",
+      "name": "国际服暗区10M仓库120M",
+      "emoji": "🎮",
+      "path": "C:\\Users\\Administrator\\Desktop\\国际服暗区10M仓库120M",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-15",
+      "cat": "folders",
+      "name": "暗区国服30级230M现金340M仓库",
+      "emoji": "🎮",
+      "path": "C:\\Users\\Administrator\\Desktop\\暗区国服30级230M现金340M仓库",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-16",
+      "cat": "folders",
+      "name": "桌面",
+      "emoji": "🖥️",
+      "path": "C:\\Users\\Administrator\\Desktop",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-17",
+      "cat": "folders",
+      "name": "下载",
+      "emoji": "⬇️",
+      "path": "C:\\Users\\Administrator\\Downloads",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-18",
+      "cat": "folders",
+      "name": "文档",
+      "emoji": "📄",
+      "path": "C:\\Users\\Administrator\\Documents",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-19",
+      "cat": "folders",
+      "name": "图片",
+      "emoji": "🖼️",
+      "path": "C:\\Users\\Administrator\\Pictures",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-20",
+      "cat": "folders",
+      "name": "视频",
+      "emoji": "🎬",
+      "path": "C:\\Users\\Administrator\\Videos",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-21",
+      "cat": "folders",
+      "name": "音乐",
+      "emoji": "🎵",
+      "path": "C:\\Users\\Administrator\\Music",
+      "kind": "folder"
+    },
+    {
+      "id": "folders-22",
+      "cat": "folders",
+      "name": "工作台目录",
+      "emoji": "🧩",
+      "path": "C:\\Users\\Administrator\\Workbench",
+      "kind": "folder"
+    },
+    {
+      "id": "work-1a2a98efb7f",
+      "cat": "work",
+      "name": "MyDouyin",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\MyDouyin.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "docs-1",
+      "cat": "docs",
+      "name": "10.22.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\10.22.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-2",
+      "cat": "docs",
+      "name": "10.24.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\10.24.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-3",
+      "cat": "docs",
+      "name": "10.26.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\10.26.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-4",
+      "cat": "docs",
+      "name": "1027.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\1027.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-5",
+      "cat": "docs",
+      "name": "11.1.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\11.1.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-6",
+      "cat": "docs",
+      "name": "21级400W已售.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\21级400W已售.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-7",
+      "cat": "docs",
+      "name": "9.30已售21级600W.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\9.30已售21级600W.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-8",
+      "cat": "docs",
+      "name": "CF链接.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\CF链接.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-9",
+      "cat": "docs",
+      "name": "QQ飞车网盘链接.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\QQ飞车网盘链接.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-10",
+      "cat": "docs",
+      "name": "steam国区.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\steam国区.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-11",
+      "cat": "docs",
+      "name": "steam国服12级400W.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\steam国服12级400W.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-12",
+      "cat": "docs",
+      "name": "国服16级600W.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\国服16级600W.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-13",
+      "cat": "docs",
+      "name": "国际服分类.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\国际服分类.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-14",
+      "cat": "docs",
+      "name": "天际线.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\天际线.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-15",
+      "cat": "docs",
+      "name": "已售9.25 12级400W.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\已售9.25 12级400W.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-16",
+      "cat": "docs",
+      "name": "已售国服16级400W.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\已售国服16级400W.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-17",
+      "cat": "docs",
+      "name": "服务器账号.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\服务器账号.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-18",
+      "cat": "docs",
+      "name": "测试卡片代码.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\测试卡片代码.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-19",
+      "cat": "docs",
+      "name": "记录.txt",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\记录.txt",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-20",
+      "cat": "docs",
+      "name": "商品编辑规格信息-20260907.xlsx",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\商品编辑规格信息-20260907.xlsx",
+      "kind": "doc"
+    },
+    {
+      "id": "docs-21",
+      "cat": "docs",
+      "name": "实名.xls",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\实名.xls",
+      "kind": "doc"
+    },
+    {
+      "id": "folders-1a2b4fba6b4",
+      "cat": "folders",
+      "name": "点我启动服务器 别乱点.exe",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\点我启动服务器 别乱点.exe.lnk",
+      "kind": "app"
+    },
+    {
+      "id": "folders-1a2b4fbd114",
+      "cat": "folders",
+      "name": "点这个 别乱点.exe",
+      "emoji": "",
+      "path": "C:\\Users\\Administrator\\Desktop\\点这个 别乱点.exe.lnk",
+      "kind": "app"
+    }
+  ]
+}
